@@ -1,0 +1,10 @@
+name: Scanner Self-Test
+
+on:
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo "Manual self-test workflow. Use VaultShield Security Gate for demo."

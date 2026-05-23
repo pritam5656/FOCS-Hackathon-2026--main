@@ -1,0 +1,13 @@
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+*.pyc
+*.egg-info/
+/report.json
+/report.html
+/reports/
+/reports-fixed/
+/reports-vuln/
+*.sqlite-journal
